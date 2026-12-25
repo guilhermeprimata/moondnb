@@ -298,8 +298,8 @@ void mnb_mixer_fx_process(mnb_mixer_fx_t *m,
         if (m->comp_env > 0.65f) {
             glue_g = mnb_clampf(1.0f - (m->comp_env - 0.65f) * 0.52f, 0.55f, 1.0f);
         }
-        sum_l *= glue_g * 1.08f;
-        sum_r *= glue_g * 1.08f;
+        sum_l *= glue_g * 1.50f;
+        sum_r *= glue_g * 1.50f;
 
         /* Brickwall limiter (strict ceiling <= 0.985, zero NaN/Inf) */
         sum_l = mnb_sanitize(mnb_soft_clip(sum_l));
