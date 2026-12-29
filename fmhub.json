@@ -1,6 +1,10 @@
 {
   "what": "Drum & Bass, Jungle & Neurofunk groovebox firmware for M-VAVE FM-1 (FM-1_709) with 4 tracks (Amen/Two-Step Breaks, Reese/808 Bass, Liquid Chords, Neuro/FX), 72 presets, 27-key CHOP slicer, and 16-bar Club Drop Auto-Mix.",
-  "kinds": ["synth", "dnb", "groovebox"],
+  "kinds": [
+    "synth",
+    "dnb",
+    "groovebox"
+  ],
   "play": "https://audiotech.projetoprimata.com/moondnb/",
-  "verify": "hub-7656c444"
+  "verify": "hub-e904cf9e"
 }
